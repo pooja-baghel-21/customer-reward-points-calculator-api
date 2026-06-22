@@ -19,3 +19,5 @@ target/
 *.db
 *.trace.db
 *.lock.db
+.metadata/
+.factorypath
