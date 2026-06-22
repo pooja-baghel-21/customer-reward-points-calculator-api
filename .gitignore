@@ -1,0 +1,21 @@
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# H2 file-based DB artifacts (we use in-memory, but just in case)
+*.db
+*.trace.db
+*.lock.db
